@@ -1,0 +1,20 @@
+{
+  "name": "draftable_compare_api",
+  "package": "draftable-compare-api",
+  "version": "1.0.0",
+  "title": "مكتبة draftable_compare_api — مكتبة draftable للغة APL للغة APL",
+  "description": "مكتبة draftable للغة APL. كلمات عربية للغة APL تلف حزمة draftable.",
+  "entry": "draftable_compare_api_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "draftable-compare-api"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "draftable_compare_api"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-draftable_compare_api"
+}
