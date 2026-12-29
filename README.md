@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة draftable_compare_api للغة APL
 
 مكتبة draftable للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `draftable`.
